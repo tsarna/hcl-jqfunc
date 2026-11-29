@@ -20,8 +20,8 @@ github.com/mitchellh/go-wordwrap v1.0.1 h1:TLuKupo69TCn6TQSyGxwI1EblZZEsQ0vMlAFQ
 github.com/mitchellh/go-wordwrap v1.0.1/go.mod h1:R62XHJLzvMFRBbcrT7m7WgmE1eOyTSsCt+hzestvNj0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/tsarna/ctyx v0.7.0 h1:90Fi9kSZifBxYUA49za8ItzZYsA563UrcONrVTRg+LA=
-github.com/tsarna/ctyx v0.7.0/go.mod h1:qQCSPbGYOUt1DPgTy+bPAZEEkFSpqfg4zm4YSnRZsP4=
+github.com/tsarna/ctyx v0.9.0 h1:6uUDQyGDYmh+457NsEjjJOVNZ0yU0Q6wZetm6fw+6LM=
+github.com/tsarna/ctyx v0.9.0/go.mod h1:qQCSPbGYOUt1DPgTy+bPAZEEkFSpqfg4zm4YSnRZsP4=
 github.com/zclconf/go-cty v1.20.0 h1:V2Mh9pu2xWPATCY7US3LnGBNSq/AAZDsqQZmmOAV7DI=
 github.com/zclconf/go-cty v1.20.0/go.mod h1:12W89jGn3JCOIQi7infWr9m80rOkb5RNYJqXMZcN4c8=
 github.com/zclconf/go-cty-debug v0.0.0-20240509010212-0d6042c53940 h1:4r45xpDWB6ZMSMNJFMOjqrGHynW3DIBuR2H9j0ug+Mo=
