@@ -3,7 +3,7 @@ module github.com/tsarna/hcl-jqfunc
 go 1.25.8
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/itchyny/gojq v0.12.20
 	github.com/stretchr/testify v1.12.1
 	github.com/tsarna/ctyx v0.10.0
